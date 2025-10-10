@@ -47,9 +47,9 @@ project-folder/ │ ├── index.html      # Main file with HTML, CSS, and Ja
 
 3. When a message is typed and sent:
 
-It’s displayed in the chat area.
+   It’s displayed in the chat area.
 
-The chat automatically scrolls to the latest message.
+   The chat automatically scrolls to the latest message.
 
 4. (Optional Future Step) Connect to a backend server to make it a multi-user real-time chat.
 
